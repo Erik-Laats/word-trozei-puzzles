@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-12",
+  "version": 1,
+  "letters": "aeiklnortwy",
+  "targets": [
+    "inter",
+    "loyal",
+    "aware"
+  ],
+  "seed": 20261212,
+  "note": null
+}
