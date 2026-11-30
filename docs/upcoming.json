@@ -1,18 +1,6 @@
 {
-  "generated": "2026-11-29T14:23:20.3955982Z",
+  "generated": "2026-11-30T17:06:26.4713193Z",
   "puzzles": [
-    {
-      "date": "2026-11-22",
-      "version": 1,
-      "letters": "aceilorstvx",
-      "targets": [
-        "color",
-        "liver",
-        "alter"
-      ],
-      "seed": 20261122,
-      "note": null
-    },
     {
       "date": "2026-11-23",
       "version": 1,
@@ -251,6 +239,18 @@
         "aware"
       ],
       "seed": 20261212,
+      "note": null
+    },
+    {
+      "date": "2026-12-13",
+      "version": 1,
+      "letters": "aefijnrstuv",
+      "targets": [
+        "sense",
+        "start",
+        "stare"
+      ],
+      "seed": 20261213,
       "note": null
     }
   ]
