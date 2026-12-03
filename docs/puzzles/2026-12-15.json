@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "version": 1,
+  "letters": "adeginorstx",
+  "targets": [
+    "treat",
+    "error",
+    "toast"
+  ],
+  "seed": 20261215,
+  "note": null
+}
