@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-03T05:15:00.2680457Z",
+  "generated": "2026-12-04T06:04:10.6385748Z",
   "puzzles": [
-    {
-      "date": "2026-11-26",
-      "version": 1,
-      "letters": "deijnorstuw",
-      "targets": [
-        "wrote",
-        "tense",
-        "suite"
-      ],
-      "seed": 20261126,
-      "note": null
-    },
     {
       "date": "2026-11-27",
       "version": 1,
@@ -251,6 +239,18 @@
         "asset"
       ],
       "seed": 20261216,
+      "note": null
+    },
+    {
+      "date": "2026-12-17",
+      "version": 1,
+      "letters": "acdeilnoqrs",
+      "targets": [
+        "dread",
+        "snail",
+        "clean"
+      ],
+      "seed": 20261217,
       "note": null
     }
   ]

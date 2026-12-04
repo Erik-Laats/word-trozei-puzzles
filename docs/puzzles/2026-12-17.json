@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-17",
+  "version": 1,
+  "letters": "acdeilnoqrs",
+  "targets": [
+    "dread",
+    "snail",
+    "clean"
+  ],
+  "seed": 20261217,
+  "note": null
+}
