@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-04T06:04:10.6385748Z",
+  "generated": "2026-12-05T14:29:40.2473660Z",
   "puzzles": [
-    {
-      "date": "2026-11-27",
-      "version": 1,
-      "letters": "adeilnorsyz",
-      "targets": [
-        "dense",
-        "solar",
-        "radar"
-      ],
-      "seed": 20261127,
-      "note": null
-    },
     {
       "date": "2026-11-28",
       "version": 1,
@@ -251,6 +239,18 @@
         "clean"
       ],
       "seed": 20261217,
+      "note": null
+    },
+    {
+      "date": "2026-12-18",
+      "version": 1,
+      "letters": "abehiklnrtu",
+      "targets": [
+        "ruler",
+        "break",
+        "eater"
+      ],
+      "seed": 20261218,
       "note": null
     }
   ]

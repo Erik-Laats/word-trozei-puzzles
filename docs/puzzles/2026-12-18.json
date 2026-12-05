@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-18",
+  "version": 1,
+  "letters": "abehiklnrtu",
+  "targets": [
+    "ruler",
+    "break",
+    "eater"
+  ],
+  "seed": 20261218,
+  "note": null
+}
