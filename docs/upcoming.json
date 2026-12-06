@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-05T14:29:40.2473660Z",
+  "generated": "2026-12-06T14:30:28.4981606Z",
   "puzzles": [
-    {
-      "date": "2026-11-28",
-      "version": 1,
-      "letters": "aeilmrstuvz",
-      "targets": [
-        "rarer",
-        "level",
-        "timer"
-      ],
-      "seed": 20261128,
-      "note": null
-    },
     {
       "date": "2026-11-29",
       "version": 1,
@@ -251,6 +239,18 @@
         "eater"
       ],
       "seed": 20261218,
+      "note": null
+    },
+    {
+      "date": "2026-12-19",
+      "version": 1,
+      "letters": "aejlnortuvy",
+      "targets": [
+        "rural",
+        "loyal",
+        "learn"
+      ],
+      "seed": 20261219,
       "note": null
     }
   ]
