@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-06T14:30:28.4981606Z",
+  "generated": "2026-12-07T17:13:55.4080215Z",
   "puzzles": [
-    {
-      "date": "2026-11-29",
-      "version": 1,
-      "letters": "aceilmnrsux",
-      "targets": [
-        "rarer",
-        "raise",
-        "smile"
-      ],
-      "seed": 20261129,
-      "note": null
-    },
     {
       "date": "2026-11-30",
       "version": 1,
@@ -251,6 +239,18 @@
         "learn"
       ],
       "seed": 20261219,
+      "note": null
+    },
+    {
+      "date": "2026-12-20",
+      "version": 1,
+      "letters": "aefilmnstuz",
+      "targets": [
+        "usual",
+        "taste",
+        "snail"
+      ],
+      "seed": 20261220,
       "note": null
     }
   ]

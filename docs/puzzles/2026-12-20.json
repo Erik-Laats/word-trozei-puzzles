@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-20",
+  "version": 1,
+  "letters": "aefilmnstuz",
+  "targets": [
+    "usual",
+    "taste",
+    "snail"
+  ],
+  "seed": 20261220,
+  "note": null
+}
