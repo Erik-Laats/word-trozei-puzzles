@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-08T16:52:36.5232568Z",
+  "generated": "2026-12-09T19:06:02.2404342Z",
   "puzzles": [
-    {
-      "date": "2026-12-01",
-      "version": 1,
-      "letters": "ahilorstuyz",
-      "targets": [
-        "array",
-        "trash",
-        "shout"
-      ],
-      "seed": 20261201,
-      "note": null
-    },
     {
       "date": "2026-12-02",
       "version": 1,
@@ -251,6 +239,18 @@
         "owing"
       ],
       "seed": 20261221,
+      "note": null
+    },
+    {
+      "date": "2026-12-22",
+      "version": 1,
+      "letters": "adefilnostx",
+      "targets": [
+        "idiot",
+        "loose",
+        "still"
+      ],
+      "seed": 20261222,
       "note": null
     }
   ]
