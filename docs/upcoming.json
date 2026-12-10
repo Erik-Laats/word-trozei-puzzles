@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-09T19:06:02.2404342Z",
+  "generated": "2026-12-10T21:00:09.4223594Z",
   "puzzles": [
-    {
-      "date": "2026-12-02",
-      "version": 1,
-      "letters": "aehilmnortz",
-      "targets": [
-        "later",
-        "hotel",
-        "heart"
-      ],
-      "seed": 20261202,
-      "note": null
-    },
     {
       "date": "2026-12-03",
       "version": 1,
@@ -251,6 +239,18 @@
         "still"
       ],
       "seed": 20261222,
+      "note": null
+    },
+    {
+      "date": "2026-12-23",
+      "version": 1,
+      "letters": "adeilnpqrtu",
+      "targets": [
+        "pride",
+        "trade",
+        "until"
+      ],
+      "seed": 20261223,
       "note": null
     }
   ]
