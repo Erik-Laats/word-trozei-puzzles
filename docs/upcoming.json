@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-10T21:00:09.4223594Z",
+  "generated": "2026-12-11T22:06:35.3698275Z",
   "puzzles": [
-    {
-      "date": "2026-12-03",
-      "version": 1,
-      "letters": "abegilnrtux",
-      "targets": [
-        "guilt",
-        "inner",
-        "eater"
-      ],
-      "seed": 20261203,
-      "note": null
-    },
     {
       "date": "2026-12-04",
       "version": 1,
@@ -251,6 +239,18 @@
         "until"
       ],
       "seed": 20261223,
+      "note": null
+    },
+    {
+      "date": "2026-12-24",
+      "version": 1,
+      "letters": "abdeiknrstu",
+      "targets": [
+        "terse",
+        "brain",
+        "beard"
+      ],
+      "seed": 20261224,
       "note": null
     }
   ]

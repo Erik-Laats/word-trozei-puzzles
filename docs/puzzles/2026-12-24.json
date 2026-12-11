@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-24",
+  "version": 1,
+  "letters": "abdeiknrstu",
+  "targets": [
+    "terse",
+    "brain",
+    "beard"
+  ],
+  "seed": 20261224,
+  "note": null
+}
