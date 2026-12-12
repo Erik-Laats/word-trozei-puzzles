@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-11T22:06:35.3698275Z",
+  "generated": "2026-12-12T20:52:33.7185261Z",
   "puzzles": [
-    {
-      "date": "2026-12-04",
-      "version": 1,
-      "letters": "dehinoqrstu",
-      "targets": [
-        "their",
-        "truth",
-        "shone"
-      ],
-      "seed": 20261204,
-      "note": null
-    },
     {
       "date": "2026-12-05",
       "version": 1,
@@ -251,6 +239,18 @@
         "beard"
       ],
       "seed": 20261224,
+      "note": null
+    },
+    {
+      "date": "2026-12-25",
+      "version": 1,
+      "letters": "aegijnorstw",
+      "targets": [
+        "again",
+        "onion",
+        "error"
+      ],
+      "seed": 20261225,
       "note": null
     }
   ]
