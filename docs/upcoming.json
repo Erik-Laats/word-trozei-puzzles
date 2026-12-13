@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-12T20:52:33.7185261Z",
+  "generated": "2026-12-13T20:02:39.8327472Z",
   "puzzles": [
-    {
-      "date": "2026-12-05",
-      "version": 1,
-      "letters": "aceiknorsty",
-      "targets": [
-        "track",
-        "eaten",
-        "sorry"
-      ],
-      "seed": 20261205,
-      "note": null
-    },
     {
       "date": "2026-12-06",
       "version": 1,
@@ -251,6 +239,18 @@
         "error"
       ],
       "seed": 20261225,
+      "note": null
+    },
+    {
+      "date": "2026-12-26",
+      "version": 1,
+      "letters": "aeijlnoprsy",
+      "targets": [
+        "error",
+        "reply",
+        "layer"
+      ],
+      "seed": 20261226,
       "note": null
     }
   ]

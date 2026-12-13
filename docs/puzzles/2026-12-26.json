@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-26",
+  "version": 1,
+  "letters": "aeijlnoprsy",
+  "targets": [
+    "error",
+    "reply",
+    "layer"
+  ],
+  "seed": 20261226,
+  "note": null
+}
