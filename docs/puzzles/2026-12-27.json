@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-27",
+  "version": 1,
+  "letters": "aefginrstuz",
+  "targets": [
+    "infer",
+    "aging",
+    "nurse"
+  ],
+  "seed": 20261227,
+  "note": null
+}

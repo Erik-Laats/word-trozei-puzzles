@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-13T20:02:39.8327472Z",
+  "generated": "2026-12-14T22:54:50.5191707Z",
   "puzzles": [
-    {
-      "date": "2026-12-06",
-      "version": 1,
-      "letters": "aefiknrstuy",
-      "targets": [
-        "faint",
-        "risky",
-        "suite"
-      ],
-      "seed": 20261206,
-      "note": null
-    },
     {
       "date": "2026-12-07",
       "version": 1,
@@ -251,6 +239,18 @@
         "layer"
       ],
       "seed": 20261226,
+      "note": null
+    },
+    {
+      "date": "2026-12-27",
+      "version": 1,
+      "letters": "aefginrstuz",
+      "targets": [
+        "infer",
+        "aging",
+        "nurse"
+      ],
+      "seed": 20261227,
       "note": null
     }
   ]
