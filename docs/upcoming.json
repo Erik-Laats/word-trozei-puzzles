@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-16T01:21:23.3004836Z",
+  "generated": "2026-12-17T11:46:05.5094546Z",
   "puzzles": [
-    {
-      "date": "2026-12-09",
-      "version": 1,
-      "letters": "aegilnopstx",
-      "targets": [
-        "stage",
-        "pilot",
-        "asset"
-      ],
-      "seed": 20261209,
-      "note": null
-    },
     {
       "date": "2026-12-10",
       "version": 1,
@@ -251,6 +239,18 @@
         "stood"
       ],
       "seed": 20261229,
+      "note": null
+    },
+    {
+      "date": "2026-12-30",
+      "version": 1,
+      "letters": "beiklnopstu",
+      "targets": [
+        "bible",
+        "until",
+        "title"
+      ],
+      "seed": 20261230,
       "note": null
     }
   ]

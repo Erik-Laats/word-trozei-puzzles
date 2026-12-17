@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-30",
+  "version": 1,
+  "letters": "beiklnopstu",
+  "targets": [
+    "bible",
+    "until",
+    "title"
+  ],
+  "seed": 20261230,
+  "note": null
+}
