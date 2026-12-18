@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-17T11:46:05.5094546Z",
+  "generated": "2026-12-18T11:27:26.5296079Z",
   "puzzles": [
-    {
-      "date": "2026-12-10",
-      "version": 1,
-      "letters": "abdelnoqrsu",
-      "targets": [
-        "urban",
-        "reuse",
-        "brand"
-      ],
-      "seed": 20261210,
-      "note": null
-    },
     {
       "date": "2026-12-11",
       "version": 1,
@@ -251,6 +239,18 @@
         "title"
       ],
       "seed": 20261230,
+      "note": null
+    },
+    {
+      "date": "2026-12-31",
+      "version": 1,
+      "letters": "aceiknrstuw",
+      "targets": [
+        "inane",
+        "newer",
+        "wrist"
+      ],
+      "seed": 20261231,
       "note": null
     }
   ]
