@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-18T11:27:26.5296079Z",
+  "generated": "2026-12-19T10:52:07.8052542Z",
   "puzzles": [
-    {
-      "date": "2026-12-11",
-      "version": 1,
-      "letters": "adehijlnort",
-      "targets": [
-        "enter",
-        "joint",
-        "trade"
-      ],
-      "seed": 20261211,
-      "note": null
-    },
     {
       "date": "2026-12-12",
       "version": 1,
@@ -251,6 +239,18 @@
         "wrist"
       ],
       "seed": 20261231,
+      "note": null
+    },
+    {
+      "date": "2027-01-01",
+      "version": 1,
+      "letters": "adeinoprstz",
+      "targets": [
+        "inane",
+        "spent",
+        "rapid"
+      ],
+      "seed": 20270101,
       "note": null
     }
   ]
