@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-19T10:52:07.8052542Z",
+  "generated": "2026-12-20T10:55:57.4580552Z",
   "puzzles": [
-    {
-      "date": "2026-12-12",
-      "version": 1,
-      "letters": "aeiklnortwy",
-      "targets": [
-        "inter",
-        "loyal",
-        "aware"
-      ],
-      "seed": 20261212,
-      "note": null
-    },
     {
       "date": "2026-12-13",
       "version": 1,
@@ -251,6 +239,18 @@
         "rapid"
       ],
       "seed": 20270101,
+      "note": null
+    },
+    {
+      "date": "2027-01-02",
+      "version": 1,
+      "letters": "abceinrstuz",
+      "targets": [
+        "nurse",
+        "abuse",
+        "stare"
+      ],
+      "seed": 20270102,
       "note": null
     }
   ]
