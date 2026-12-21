@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-20T10:55:57.4580552Z",
+  "generated": "2026-12-21T13:12:23.6352965Z",
   "puzzles": [
-    {
-      "date": "2026-12-13",
-      "version": 1,
-      "letters": "aefijnrstuv",
-      "targets": [
-        "sense",
-        "start",
-        "stare"
-      ],
-      "seed": 20261213,
-      "note": null
-    },
     {
       "date": "2026-12-14",
       "version": 1,
@@ -251,6 +239,18 @@
         "stare"
       ],
       "seed": 20270102,
+      "note": null
+    },
+    {
+      "date": "2027-01-03",
+      "version": 1,
+      "letters": "aegilnstuwx",
+      "targets": [
+        "stunt",
+        "guilt",
+        "title"
+      ],
+      "seed": 20270103,
       "note": null
     }
   ]
