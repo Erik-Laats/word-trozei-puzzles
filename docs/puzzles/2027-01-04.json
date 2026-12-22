@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-04",
+  "version": 1,
+  "letters": "aeinopqrsty",
+  "targets": [
+    "story",
+    "reset",
+    "toast"
+  ],
+  "seed": 20270104,
+  "note": null
+}
