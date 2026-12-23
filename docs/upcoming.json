@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-22T12:48:31.0856954Z",
+  "generated": "2026-12-23T12:28:01.5805854Z",
   "puzzles": [
-    {
-      "date": "2026-12-15",
-      "version": 1,
-      "letters": "adeginorstx",
-      "targets": [
-        "treat",
-        "error",
-        "toast"
-      ],
-      "seed": 20261215,
-      "note": null
-    },
     {
       "date": "2026-12-16",
       "version": 1,
@@ -251,6 +239,18 @@
         "toast"
       ],
       "seed": 20270104,
+      "note": null
+    },
+    {
+      "date": "2027-01-05",
+      "version": 1,
+      "letters": "aefhiklnort",
+      "targets": [
+        "alone",
+        "trail",
+        "alter"
+      ],
+      "seed": 20270105,
       "note": null
     }
   ]

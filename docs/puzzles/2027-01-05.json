@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-05",
+  "version": 1,
+  "letters": "aefhiklnort",
+  "targets": [
+    "alone",
+    "trail",
+    "alter"
+  ],
+  "seed": 20270105,
+  "note": null
+}
