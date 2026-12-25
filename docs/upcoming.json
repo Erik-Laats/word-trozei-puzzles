@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-24T12:36:47.7598885Z",
+  "generated": "2026-12-25T12:22:25.8797067Z",
   "puzzles": [
-    {
-      "date": "2026-12-17",
-      "version": 1,
-      "letters": "acdeilnoqrs",
-      "targets": [
-        "dread",
-        "snail",
-        "clean"
-      ],
-      "seed": 20261217,
-      "note": null
-    },
     {
       "date": "2026-12-18",
       "version": 1,
@@ -251,6 +239,18 @@
         "eagle"
       ],
       "seed": 20270106,
+      "note": null
+    },
+    {
+      "date": "2027-01-07",
+      "version": 1,
+      "letters": "adfijlnorsu",
+      "targets": [
+        "onion",
+        "radio",
+        "fluid"
+      ],
+      "seed": 20270107,
       "note": null
     }
   ]

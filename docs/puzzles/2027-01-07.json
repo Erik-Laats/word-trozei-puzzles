@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-07",
+  "version": 1,
+  "letters": "adfijlnorsu",
+  "targets": [
+    "onion",
+    "radio",
+    "fluid"
+  ],
+  "seed": 20270107,
+  "note": null
+}
