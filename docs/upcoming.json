@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-25T12:22:25.8797067Z",
+  "generated": "2026-12-26T11:46:22.7173508Z",
   "puzzles": [
-    {
-      "date": "2026-12-18",
-      "version": 1,
-      "letters": "abehiklnrtu",
-      "targets": [
-        "ruler",
-        "break",
-        "eater"
-      ],
-      "seed": 20261218,
-      "note": null
-    },
     {
       "date": "2026-12-19",
       "version": 1,
@@ -251,6 +239,18 @@
         "fluid"
       ],
       "seed": 20270107,
+      "note": null
+    },
+    {
+      "date": "2027-01-08",
+      "version": 1,
+      "letters": "acilnoprtuz",
+      "targets": [
+        "pupil",
+        "trial",
+        "pilot"
+      ],
+      "seed": 20270108,
       "note": null
     }
   ]

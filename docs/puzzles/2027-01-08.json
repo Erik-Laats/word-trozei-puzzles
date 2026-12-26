@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-08",
+  "version": 1,
+  "letters": "acilnoprtuz",
+  "targets": [
+    "pupil",
+    "trial",
+    "pilot"
+  ],
+  "seed": 20270108,
+  "note": null
+}
