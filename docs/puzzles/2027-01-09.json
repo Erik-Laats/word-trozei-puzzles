@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-09",
+  "version": 1,
+  "letters": "aceilnorsxy",
+  "targets": [
+    "sense",
+    "circa",
+    "lyric"
+  ],
+  "seed": 20270109,
+  "note": null
+}

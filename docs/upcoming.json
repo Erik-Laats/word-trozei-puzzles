@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-26T11:46:22.7173508Z",
+  "generated": "2026-12-27T11:53:54.0106087Z",
   "puzzles": [
-    {
-      "date": "2026-12-19",
-      "version": 1,
-      "letters": "aejlnortuvy",
-      "targets": [
-        "rural",
-        "loyal",
-        "learn"
-      ],
-      "seed": 20261219,
-      "note": null
-    },
     {
       "date": "2026-12-20",
       "version": 1,
@@ -251,6 +239,18 @@
         "pilot"
       ],
       "seed": 20270108,
+      "note": null
+    },
+    {
+      "date": "2027-01-09",
+      "version": 1,
+      "letters": "aceilnorsxy",
+      "targets": [
+        "sense",
+        "circa",
+        "lyric"
+      ],
+      "seed": 20270109,
       "note": null
     }
   ]
