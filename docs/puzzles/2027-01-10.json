@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-10",
+  "version": 1,
+  "letters": "aeginopqrst",
+  "targets": [
+    "arena",
+    "print",
+    "sense"
+  ],
+  "seed": 20270110,
+  "note": null
+}

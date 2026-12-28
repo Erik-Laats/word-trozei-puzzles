@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-27T11:53:54.0106087Z",
+  "generated": "2026-12-28T14:32:30.8345155Z",
   "puzzles": [
-    {
-      "date": "2026-12-20",
-      "version": 1,
-      "letters": "aefilmnstuz",
-      "targets": [
-        "usual",
-        "taste",
-        "snail"
-      ],
-      "seed": 20261220,
-      "note": null
-    },
     {
       "date": "2026-12-21",
       "version": 1,
@@ -251,6 +239,18 @@
         "lyric"
       ],
       "seed": 20270109,
+      "note": null
+    },
+    {
+      "date": "2027-01-10",
+      "version": 1,
+      "letters": "aeginopqrst",
+      "targets": [
+        "arena",
+        "print",
+        "sense"
+      ],
+      "seed": 20270110,
       "note": null
     }
   ]
