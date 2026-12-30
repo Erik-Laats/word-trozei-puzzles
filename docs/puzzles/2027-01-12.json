@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-12",
+  "version": 1,
+  "letters": "aefgiknrstu",
+  "targets": [
+    "rarer",
+    "eager",
+    "using"
+  ],
+  "seed": 20270112,
+  "note": null
+}
