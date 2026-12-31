@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-30T12:56:59.0446660Z",
+  "generated": "2026-12-31T13:15:42.1225955Z",
   "puzzles": [
-    {
-      "date": "2026-12-23",
-      "version": 1,
-      "letters": "adeilnpqrtu",
-      "targets": [
-        "pride",
-        "trade",
-        "until"
-      ],
-      "seed": 20261223,
-      "note": null
-    },
     {
       "date": "2026-12-24",
       "version": 1,
@@ -251,6 +239,18 @@
         "using"
       ],
       "seed": 20270112,
+      "note": null
+    },
+    {
+      "date": "2027-01-13",
+      "version": 1,
+      "letters": "adeijnorstw",
+      "targets": [
+        "sweet",
+        "radio",
+        "aware"
+      ],
+      "seed": 20270113,
       "note": null
     }
   ]
