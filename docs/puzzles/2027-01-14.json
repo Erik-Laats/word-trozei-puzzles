@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-14",
+  "version": 1,
+  "letters": "acdeilnortz",
+  "targets": [
+    "trade",
+    "radar",
+    "color"
+  ],
+  "seed": 20270114,
+  "note": null
+}

@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-31T13:15:42.1225955Z",
+  "generated": "2027-01-01T13:47:16.2980523Z",
   "puzzles": [
-    {
-      "date": "2026-12-24",
-      "version": 1,
-      "letters": "abdeiknrstu",
-      "targets": [
-        "terse",
-        "brain",
-        "beard"
-      ],
-      "seed": 20261224,
-      "note": null
-    },
     {
       "date": "2026-12-25",
       "version": 1,
@@ -251,6 +239,18 @@
         "aware"
       ],
       "seed": 20270113,
+      "note": null
+    },
+    {
+      "date": "2027-01-14",
+      "version": 1,
+      "letters": "acdeilnortz",
+      "targets": [
+        "trade",
+        "radar",
+        "color"
+      ],
+      "seed": 20270114,
       "note": null
     }
   ]
