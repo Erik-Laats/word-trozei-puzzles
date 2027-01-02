@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-15",
+  "version": 1,
+  "letters": "aeimnorstxy",
+  "targets": [
+    "axiom",
+    "array",
+    "meant"
+  ],
+  "seed": 20270115,
+  "note": null
+}

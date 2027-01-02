@@ -1,18 +1,6 @@
 {
-  "generated": "2027-01-01T13:47:16.2980523Z",
+  "generated": "2027-01-02T12:23:58.4859306Z",
   "puzzles": [
-    {
-      "date": "2026-12-25",
-      "version": 1,
-      "letters": "aegijnorstw",
-      "targets": [
-        "again",
-        "onion",
-        "error"
-      ],
-      "seed": 20261225,
-      "note": null
-    },
     {
       "date": "2026-12-26",
       "version": 1,
@@ -251,6 +239,18 @@
         "color"
       ],
       "seed": 20270114,
+      "note": null
+    },
+    {
+      "date": "2027-01-15",
+      "version": 1,
+      "letters": "aeimnorstxy",
+      "targets": [
+        "axiom",
+        "array",
+        "meant"
+      ],
+      "seed": 20270115,
       "note": null
     }
   ]
